@@ -7,6 +7,7 @@
 #include <mutex>
 #include <assert.h>
 #include <memory>
+#include <stdexcept>
 
 namespace co
 {
